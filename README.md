@@ -7,8 +7,6 @@
 
 [![alisariyer](https://github-profile-trophy.vercel.app/?username=alisariyer "alisariyer")](https://github.com/ryo-ma/github-profile-trophy)
 
-[![sariyer_ali](https://img.shields.io/twitter/follow/sariyer_ali?logo=twitter&style=for-the-badge)](https://twitter.com/sariyer_ali)
-
 - 🖱️ I’m currently working on [A full-stack quiz application](https://github.com/alisariyer/quizer) & [Campground Full-Stack Project](https://github.com/alisariyer/campground)
 
 - 📘 I’m currently learning **Node.js, Express.js, MongoDB, Jest, Web Application Design**
@@ -23,7 +21,6 @@
 
 ### Connect with me:
 <p align="left">
-<a href="https://twitter.com/sariyer_ali" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="sariyer_ali" height="30" width="40" /></a>
 <a href="https://linkedin.com/in/alisariyer" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="alisariyer" height="30" width="40" /></a>
 </p>
 
