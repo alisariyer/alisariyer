@@ -1,37 +1,23 @@
-![alisariyer](./public/images/alisariyer-hero.png)
+# Hi, I'm Ali Sariyer
 
-# Hi 👋, I'm Ali Sariyer
-## A passionate front-end developer from the Netherlands 🌊
+I'm a front-end developer based in the Netherlands. I build web tools for teachers and learners, drawing on my experience in the classroom and in IT support.
 
-![alisariyer](https://komarev.com/ghpvc/?username=alisariyer&label=Profile%20views&color=0e75b6&style=flat)
+[Browse my repositories](https://github.com/alisariyer?tab=repositories)
 
-[![alisariyer](https://github-profile-trophy.vercel.app/?username=alisariyer "alisariyer")](https://github.com/ryo-ma/github-profile-trophy)
+## What I'm building
 
-- 🖱️ I’m currently working on [A full-stack quiz application](https://github.com/alisariyer/quizer) & [Campground Full-Stack Project](https://github.com/alisariyer/campground)
+### [Teamonster](https://github.com/alisariyer/teamonster) · Random team generator
 
-- 📘 I’m currently learning **Node.js, Express.js, MongoDB, Jest, Web Application Design**
+A few students are absent and the lesson starts in a minute. How do you split the class into teams? I’m building Teamonster to turn the names of the students in the room into random groups.
 
-- 👨‍💻 All of my projects are available at [my github page](https://github.com/alisariyer)
+I’m using **HTML, CSS and vanilla JavaScript** to work through practical interface questions. How should the form explain an invalid team size? How can someone using a screen reader tell when the teams have changed?
 
-- 💬 Ask me about **Web Application Development**
+## More projects
 
-- 📫 Reach me from linkedin page
+| Project | What I worked on |
+| --- | --- |
+| [Quizer](https://github.com/alisariyer/quizer) | A full-stack quiz app built with Express, EJS and MongoDB, with Joi for input validation. |
+| [Comments App](https://github.com/alisariyer/comments-app) | A responsive interface for reading, adding, editing and deleting comments. |
+| [Tenzies](https://github.com/alisariyer/tenzies) | A React dice game that tracks which dice the player keeps between rolls. |
 
-- 📄 Know about my experiences [https://linkedin.com/in/alisariyer](https://linkedin.com/in/alisariyer)
-
-### Connect with me:
-<p align="left">
-<a href="https://linkedin.com/in/alisariyer" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="alisariyer" height="30" width="40" /></a>
-</p>
-
-<h3 align="left">Languages and Tools:</h3>
-
-[![My Skills](https://skills.thijs.gg/icons?i=js,html,css,sass,bootstrap,react,nodejs,express,mongo,sqlite,postman,pug,py,django,firebase,git,ai,ps,figma,bash&theme=light)](https://skills.thijs.gg)
-
-***
-
-![alisariyer](https://github-readme-stats.vercel.app/api/top-langs?username=alisariyer&show_icons=true&locale=en&layout=compact)
-
-![alisariyer](https://github-readme-stats.vercel.app/api?username=alisariyer&show_icons=true&locale=en)
-
-![alisariyer](https://github-readme-streak-stats.herokuapp.com/?user=alisariyer&)
+If you use random teams in your classroom, [tell me on LinkedIn](https://www.linkedin.com/in/alisariyer/) how you handle an uneven number of students. I’d love to hear what works for you.
