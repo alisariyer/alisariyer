@@ -1,7 +1,5 @@
 <img src="./public/images/profile-banner.png" alt="Ali Sariyer - Front-end Developer" width="100%">
 
-# Hi, I'm Ali Sariyer
-
 I'm a front-end developer based in the Netherlands. I build web tools for teachers and learners, drawing on my experience in the classroom and in IT support.
 
 [Browse my repositories](https://github.com/alisariyer?tab=repositories)
